@@ -8,10 +8,10 @@
     "userInterfaceStyle": "dark",
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.yourname.stormfallisland"
+      "bundleIdentifier": "com.para77.stormfallisland"
     },
     "android": {
-      "package": "com.yourname.stormfallisland",
+      "package": "com.para77.stormfallisland",
       "adaptiveIcon": {
         "backgroundColor": "#0c1519",
         "foregroundImage": "./assets/android-icon-foreground.png",
