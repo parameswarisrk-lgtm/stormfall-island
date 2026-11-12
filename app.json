@@ -19,6 +19,11 @@
         "monochromeImage": "./assets/android-icon-monochrome.png"
       }
     },
-    "owner": "para77s-team"
+    "owner": "para77s-team",
+    "extra": {
+      "eas": {
+        "projectId": "d05da2c8-6bcc-44a7-9712-fac482b2c472"
+      }
+    }
   }
 }
